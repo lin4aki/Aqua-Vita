@@ -30,9 +30,6 @@ h3 {
 .parking-section-title {
     font-size: 34px;
 }
-/*.parking-section-title {*/
-/*    font-size: 24px;*/
-/*}*/
 .table-title {
     font-size: 14px;
 }
@@ -314,5 +311,66 @@ a {
     }
     .slide-main.reverse {
         grid-template-columns: 1fr 1fr !important;
+    }
+}
+
+@media (max-width: 1199px) {
+    .main-heading {
+        font-size: 30px;
+    }
+    #slide1 .slide-main {
+        padding: 30px 0;
+    }
+    #slide1 .aqua-vita-title {
+        font-size: 32px !important;
+    }
+    #slide1 .main-title {
+        font-size: 24px !important;
+    }
+    #slide1 .slogan-line,
+    #slide1 .slogan {
+        font-size: 16px !important;
+    }
+    .slide-container {
+        height: auto !important;
+    }
+    .slide-main.reverse,
+    .slide-main {
+        grid-template-columns: 100% !important;
+        height: auto !important;
+    }
+    .slide-right {
+        padding: 20px 15px !important;
+    }
+    .slide-main.reverse .slide-left{
+        order: -1;
+    }
+
+    .slide-header {
+        display: none;
+    }
+    body #slide8 .floor-image,
+    body #slide9 .floor-image,
+    body #slide10 .floor-image,
+    body #slide11 .floor-image,
+    body #slide12 .floor-image,
+    body #slide13 .floor-image,
+    body #slide14 .floor-image,
+    body #slide15 .floor-image {
+        margin: 25px 0;
+        height: auto !important;
+    }
+    .landscaping-title, .legend-title, .technologies-title, .apartments-title, .parking-section-title {
+        margin-top: 0;
+        margin-bottom: 10px !important;
+        font-size: 28px;
+    }
+    .swiper-pagination-bullet,
+    .swiper-pagination {
+        display: none !important;
+    }
+
+    .content-wrapper {
+        text-align: left;
     }
 }

@@ -167,3 +167,9 @@
 #slide3 .contact-text div {
     color: #333;
 }
+
+@media (max-width: 1199px) {
+    #slide3 .landscaping-content {
+        gap: 15px;
+    }
+}

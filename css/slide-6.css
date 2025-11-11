@@ -158,7 +158,6 @@
 /* Responsive Design */
 @media (max-width: 768px) {
     #slide6 .apartments-title {
-        font-size: 4vw;
         margin-bottom: 3vw;
     }
     #slide6 .apartments-description p {
