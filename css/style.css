@@ -26,12 +26,13 @@ h3 {
 .landscaping-title,
 .legend-title,
 .technologies-title,
-.apartments-title{
+.apartments-title,
+.parking-section-title {
     font-size: 34px;
 }
-.parking-section-title {
-    font-size: 24px;
-}
+/*.parking-section-title {*/
+/*    font-size: 24px;*/
+/*}*/
 .table-title {
     font-size: 14px;
 }
@@ -148,28 +149,27 @@ a {
 }
 
 .slide-header .address {
-    font-size: 1.1vw;
+    font-size: 18px;
     color: #666;
     font-weight: 500;
 }
 
 .slide-header .website {
-    font-size: 1.1vw;
+    font-size: 18px;
     color: #2C5C54;
     font-weight: 600;
     text-decoration: none;
 }
 
 .slide-header .complex-name {
-    font-size: 1.4vw;
+    font-size: 24px;
     color: #2C5C54;
     font-weight: 700;
     letter-spacing: 1px;
 }
 
 .slide-header .page-number {
-    font-size: 1.1vw;
-    color: #999;
+    font-size: 18px;
     font-weight: 700;
     color: #BB8F68;
 }
